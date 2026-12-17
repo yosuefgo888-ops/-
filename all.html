@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<style>
+body{
+    background-color:#87CEFA;
+    padding: 30px;
+    margin: 0;
+    font-family: oblique,Arial, sans-serif;
+}
+main{
+    margin:  90px auto;
+    border: 1px solid;
+    max-width: 360px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 30px;
+}
+
+#ob{
+    text-align: center;
+    cursor: pointer;
+    border-radius: 20px;
+    border: 1px solid #000000;
+    padding:5px;
+    font-weight: bold;
+    font-size: 16px;
+    background-color: green;
+    color: #ffffff;
+}
+p{
+    font-weight: bold;
+    font-size: 30px;
+}
+#tb{
+    border: 1px solid #000000;
+    border-radius:100px ;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor:pointer;
+    background-color: green;
+    color:#ffffff;
+
+    margin-top:-16;
+}
+.dark{
+    background-color: #535151;
+
+}
+
+
+</style>
+<title>
+صلى على سيدنا النبى
+</title>
+</head>
+<body>
+<main>
+<button type="button" id="ob">
+الوضع اليلى
+</button>
+<p>«اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى سَيِّدِنَا إِبْرَاهِيمَ وَعَلَى آلِ سَيِّدِنَا إِبْرَاهِيمَ، وَ بَارِكْ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِ سَيِّدِنَا مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى سَيِّدِنَا إِبْرَاهِيمَ وَعَلَى آلِ سَيِّدِنَا إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ»
+</p>
+<button type="button" id="tb">
+10
+</button>
+</main>
+<script>
+let elwd= document.getElementById("ob")
+let num= document.getElementById("tb")
+function them(){
+    if(elwd.textContent==="الوضع اليلى"){
+        elwd.textContent='الوضع النهارى'
+        document.body.classList.add('dark')
+    }
+    else{
+        elwd.textContent="الوضع اليلى"
+        document.body.classList.remove('dark')
+    }
+}
+function count(){
+    let r =Number(num.textContent)
+    if (r>0){
+      r=r-1
+      if (r==0){
+        num.textContent='تم'
+      }
+      else{
+      num.textContent=String(r)
+}   
+}
+}
+elwd.addEventListener("click",them)
+num.addEventListener("click",count)
+</script>
+</body>
+</html>
